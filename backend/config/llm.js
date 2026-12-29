@@ -6,6 +6,7 @@ dotenv.config();
 const llm = new ChatGoogle({
   apiKey: process.env.GOOGLE_API_KEY,
   model: "gemini-3.5-flash-lite",
+  // model: "gemma-4-31b-it",
 });
 
 export default llm;
